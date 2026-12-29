@@ -1,0 +1,14 @@
+<!doctype html>
+<html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>高中物理数字实验室</title><link rel="stylesheet" href="css/style.css"></head>
+<body>
+<header><div class="wrap bar"><a href="./index.html" class="brand"><b>Φ</b>高中物理数字实验室</a><nav><a href="#labs">演示实验</a><a href="#books">教材目录</a><span>网页版</span></nav></div></header>
+<main class="wrap">
+<section class="hero" id="labs"><div><small>选择性必修第一册　 /　 第二章</small><h1>机械振动</h1><p>拖动振子、改变摆长、寻找共振峰。<br>从一次往复运动，看清位移、速度和能量的变化。</p>
+<a class="go" href="experiments/simple-harmonic-motion/index.html">进入简谐运动实验　→</a></div>
+<svg aria-hidden="true" viewBox="0 0 470 215" id="signal"></svg></section>
+<div class="section-head"><h2>演示实验</h2><span>三个实验覆盖本章六节内容，可独立导出 HTML 和 ZIP</span></div>
+<div class="cards" id="experimentGrid"></div>
+<div class="section-head" id="books"><h2>教材目录</h2><div class="filters"><select id="series" aria-label="教材类型"><option value="all">全部六册</option><option value="b">必修</option><option value="s">选择性必修</option></select><input type="search" id="find" placeholder="搜索册名、章节或实验" aria-label="搜索教材"><button id="clear">重置</button></div></div>
+<div id="bookGrid" class="cards"></div><div id="empty" hidden>没有匹配的章节。试试“机械振动”或“电磁感应”。</div>
+<footer>人教版高中物理　 /　 6 册教材　27 章　1 篇序言 <a href="#labs">返回顶部 ↑</a></footer>
+</main><script src="js/catalog.js"></script><script src="js/app.js"></script></body></html>

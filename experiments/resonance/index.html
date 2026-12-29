@@ -1,0 +1,58 @@
+<!doctype html>
+<html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>受迫振动与共振 · 高中物理数字实验室</title><link rel="stylesheet" href="../../css/experiment.css"><script id="labStyle" type="text/plain">*{box-sizing:border-box}
+:root{color-scheme:light;--text:#152f48;--sub:#526b80;--teal:#00776e;--edge:#dce5eb;--blue:#175881}
+body{font:14px/1.6 "Microsoft YaHei","PingFang SC",Arial,sans-serif;color:var(--text);margin:0;background:#f1f5f8;font-variant-numeric:tabular-nums}
+a{color:var(--teal);text-decoration:none}a:hover{text-decoration:underline}
+button,input,select{font:inherit;color:inherit}button,select,.reference{cursor:pointer;border:1px solid #ccd9e2;background:#fff;border-radius:8px;padding:7px 13px;font-size:13px;font-weight:600;line-height:1.55}
+button:hover,select:hover,.reference:hover{border-color:#33867c;background:#edf9f7;text-decoration:none}
+:focus-visible{outline:3px solid #eca44a;outline-offset:3px}button:disabled{opacity:.45;cursor:default}
+button[aria-pressed=true]{color:#03665c;background:#def3ee;border-color:#b3dfd4}
+header{background:#102f4b;color:#fff}
+.head-shell,main{width:min(1330px,95%);margin:auto}
+.head-shell,.intro,.subhead,.controls,.jumps,.seek,.params label span,.energy-row,.comparison,footer{display:flex;align-items:center;justify-content:space-between;gap:10px}
+.head-shell{min-height:63px;padding:10px 0}
+.brand,nav,.tabs,.presets,.measure-controls{display:flex;align-items:center;gap:8px;flex-wrap:wrap}
+.brand{font-weight:700;font-size:16px;gap:12px}.phi{font:700 26px Georgia;color:#99e4d6}.brand i{height:17px;width:1px;background:#54718a}.crumb{font-size:13px;color:#c7dbe8;font-weight:400}
+header a{color:inherit}.reference,.quiet{color:#eef6fc;background:#ffffff0b;border-color:#557086}.quiet:hover,.reference:hover{color:white;background:#ffffff1f;border-color:#d2e7eb}
+.intro{margin:21px 0 17px}.intro h1{font-size:29px;line-height:1.4}.intro p{margin-top:3px;color:var(--sub)}.presets{justify-content:flex-end}
+h1,h2,p,dl,dd{margin:0}h2{font-size:17px;letter-spacing:.02em}
+.viewport,.lower{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:17px}
+.surface{min-width:0;background:white;border:1px solid var(--edge);border-radius:16px;padding:19px 21px;box-shadow:0 3px 10px #16335404}
+.subhead{min-height:34px;margin-bottom:11px}.minor,.caption,.stagehint,.context,footer{color:var(--sub);font-size:12px}.minor{text-align:right}
+#timeLabel{color:var(--teal);font-weight:700;background:#e9f6f3;border-radius:7px;padding:4px 10px}
+svg{display:block;width:100%;height:auto;user-select:none;touch-action:none}
+.stage svg{border-radius:11px;cursor:grab;max-height:310px}svg:active{cursor:grabbing}.stagehint{margin:8px 0 14px}
+.controls{justify-content:flex-start;gap:7px;flex-wrap:wrap}.controls button{min-width:66px}.controls select{margin-left:auto}
+button.action{color:white;background:#096c63;border-color:#096c63;min-width:84px}button.action:hover{background:#07594f}
+.seek{font-size:12px;color:var(--sub);margin:13px 0 5px}.seek span{white-space:nowrap}.seek input{flex:1;min-width:30px}
+input[type=range]{accent-color:#007c70;width:100%;cursor:pointer;margin:0;display:block;height:23px}
+.jumps{gap:6px}.choice{flex:1;font:500 13px/1.2 Arial,"Microsoft YaHei";border:none;padding:6px;color:#36556f;background:#edf3f7}
+.params{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px 24px;border-top:1px solid var(--edge);margin-top:17px;padding-top:15px}
+.params label span{font-size:13px;gap:3px;flex-wrap:wrap;margin-bottom:2px;font-weight:600}.params output{color:var(--teal)}
+.context{margin-top:11px;padding:10px 13px;border-radius:9px;background:#f4f8fa;line-height:1.7}.context b{font-size:13px;color:var(--text)}
+.tabs{padding:3px;background:#edf3f7;border-radius:9px;gap:1px}
+.tabs button{border:none;background:none;padding:5px 11px;color:var(--sub)}
+.tabs button[aria-pressed=true]{background:#fff;color:var(--teal);box-shadow:0 1px 4px #1534531a}
+.readings{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px;margin:13px 0}
+.readings div{background:#f6f9fb;padding:8px 12px;border-left:3px solid var(--v);border-radius:4px 8px 8px 4px}
+.readings small{font-size:13px}.readings small span{color:var(--sub);font-size:11px}.readings b{display:block;font:600 clamp(18px,1.6vw,24px)/1.4 Arial,sans-serif;color:var(--v)}
+#plots svg{cursor:crosshair}#plots svg+svg{margin-top:7px}
+.caption{margin:14px 0 0}.comparison{flex-wrap:wrap;font-size:13px;font-weight:600;color:var(--teal);margin:15px 0}.comparison span+span{color:#a0471d}
+.to-peak{display:block;margin:12px auto}.lower,.lessons,.measurement{margin-top:17px}
+.energy-row{display:grid;grid-template-columns:74px minmax(0,1fr) 106px;gap:12px;margin:10px 0;font-size:13px}
+.energy-row div{height:9px;background:#e7eff4;border-radius:12px;overflow:hidden}.energy-row i{height:100%;display:block;border-radius:12px}
+.energy-row output{text-align:right;font-family:Arial,sans-serif}.equation{font-size:18px;color:#076f69;margin:14px 0 8px;font-weight:600}
+.explain p,.measurement p,dd{color:var(--sub);line-height:1.85;font-size:14px}
+dl{display:grid;grid-template-columns:repeat(3,1fr);column-gap:26px}dl div{border-top:1px solid var(--edge);padding:13px 0}dt{color:var(--teal);font-weight:700;margin-bottom:4px}
+.measure-controls{margin:15px 0}.measure-controls label{margin-right:8px}input[type=number]{padding:5px;border-radius:6px;width:100px;border:1px solid #c7d7e2}
+#expected{font-size:14px;color:#895222}.scroll{overflow:auto}table{border-collapse:collapse;width:100%;text-align:center;font-size:13px;white-space:nowrap;margin-top:15px}th{background:#edf4f7}td,th{border-bottom:1px solid var(--edge);padding:9px}
+footer{padding:22px 0 32px}#toast{position:fixed;bottom:20px;left:50%;transform:translateX(-50%);padding:12px 17px;background:#12334e;color:#fff;border-radius:10px;max-width:94vw;z-index:8}
+@media(max-width:950px){.viewport,.lower{grid-template-columns:1fr}.intro,.head-shell{align-items:flex-start;flex-wrap:wrap}.presets{justify-content:flex-start}dl{grid-template-columns:1fr 1fr}main,.head-shell{max-width:760px}.head-shell{padding:13px 0}.stage svg{max-height:none}}
+@media(max-width:590px){.surface{padding:13px 12px}.brand{font-size:14px}.crumb{display:none}.brand i{display:none}.intro h1{font-size:24px}.intro{margin:15px 0}.intro p,.presets button,.controls button,.controls select,button,select,.reference,.params label span,.measure-controls{font-size:12px}.params{gap:10px}.subhead{flex-wrap:wrap;gap:5px}
+button,select,.reference,.tabs button{padding:6px 8px}.controls{gap:4px}.controls button{min-width:0;padding:7px}.controls select{margin-left:0}button.action{min-width:52px}.choice{padding:6px 1px}.readings{gap:4px}.readings div{padding:7px 5px}.readings b{font-size:16px}.readings small{font-size:11px}.readings small span{display:block}dl{grid-template-columns:1fr}
+#plots svg text{font-size:19px}.stage svg text{font-size:19px}.stage svg{min-height:125px}.energy-row{grid-template-columns:61px 1fr 95px;gap:7px}footer,.head-shell{flex-wrap:wrap}h2{font-size:16px}.minor{font-size:11px}.params label{align-self:end}}
+@media print{body{background:white}header,footer,.presets,.controls,.jumps,.seek,.measure-controls,.tabs,.stagehint,.to-peak{display:none}.viewport,.lower{grid-template-columns:1fr 1fr}.surface,dl div{box-shadow:none;break-inside:avoid}input[type=range]{display:none}.params{gap:5px}.intro{margin:8px 0}}
+
+</script></head>
+<body><div id="app"></div><noscript>请在浏览器中启用 JavaScript。</noscript><script src="../../js/experiment.js?v=0.3.1"></script>
+<script>mountLab("resonance");</script></body></html>
